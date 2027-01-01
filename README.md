@@ -1,16 +1,22 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:071426,20:123B70,45:087CA7,70:E6A817,100:071426&text=ELIUD%20ROTICH&fontSize=72&fontColor=FFFFFF&fontAlignY=37&desc=FLIGHT%20SYSTEM%20%2F%2F%20ENGINEERING%20THE%20FUTURE&descSize=15&descColor=FACC15&animation=twinkling&font=Orbitron" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050B18,20:123C78,45:087CA7,70:E6A817,100:050B18&text=ELIUD%20ROTICH&fontSize=76&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20AI%20ENGINEER%20%7C%20TECHNOLOGY%20BUILDER&descSize=14&descColor=FACC15&animation=twinkling&font=Orbitron" width="100%"/>
 
-<img src="./assets/fighter-jet.gif" width="100%" alt="Cinematic fighter jet animation"/>
+<img src="./assets/anime-banner.gif" width="100%" alt="Cinematic futuristic anime and technology animation"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=18&duration=2300&pause=700&color=38BDF8&center=true&vCenter=true&width=850&height=45&lines=%5B+FULL-STACK+ENGINEER+%5D;%5B+AI+%26+INTELLIGENCE+SYSTEMS+%5D;%5B+SOFTWARE+ARCHITECTURE+%5D;%5B+BUILDING+WITHOUT+LIMITS+%5D"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=19&duration=2200&pause=600&color=38BDF8&center=true&vCenter=true&width=850&height=50&lines=%E2%9A%A1+FULL-STACK+SOFTWARE+ENGINEER;%E2%97%88+ARTIFICIAL+INTELLIGENCE+%26+MACHINE+LEARNING;%E2%96%B6+BUILDING+SCALABLE+DIGITAL+SYSTEMS;%E2%9C%A6+ENGINEERING+THE+NEXT+GENERATION+OF+TECHNOLOGY" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/ORIGIN-NAIROBI%2C%20KENYA-16A34A?style=for-the-badge&labelColor=071426"/>
-<img src="https://img.shields.io/badge/OPERATION-GLOBAL-2563EB?style=for-the-badge&labelColor=071426"/>
-<img src="https://img.shields.io/badge/STATUS-ACTIVE-F59E0B?style=for-the-badge&labelColor=071426"/>
+<img src="https://img.shields.io/badge/NAIROBI_KENYA-FFFFFF?style=for-the-badge&labelColor=123C78"/>
+<img src="https://img.shields.io/badge/SOFTWARE_ENGINEERING-38BDF8?style=for-the-badge&labelColor=071426"/>
+<img src="https://img.shields.io/badge/AI_INNOVATION-FACC15?style=for-the-badge&labelColor=071426"/>
+
+<br/><br/>
+
+<a href="https://eliud-portfolio.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://github.com/Rotz-kirwa"><img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/></a>
+<a href="https://www.linkedin.com/in/eliudrotich-dev/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
 </div>
 
@@ -18,63 +24,66 @@
 
 <div align="center">
 
-# ✦ DEVELOPER PROFILE
-
-**ENGINEER IDEAS. BUILD INTELLIGENCE. CREATE IMPACT.**
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=23&duration=2500&pause=700&color=38BDF8&center=true&vCenter=true&width=750&height=50&lines=%E2%9C%A6+DEVELOPER+IDENTITY;%E2%9C%A6+BEYOND+THE+LINES+OF+CODE" />
 
 </div>
 
 <table>
 <tr>
-<td width="50%" valign="top" align="center">
+<td align="center" width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/01-IDENTITY-2563EB?style=for-the-badge&labelColor=071426"/>
+<img src="https://img.shields.io/badge/%E2%96%B6_01-IDENTITY-2563EB?style=for-the-badge&labelColor=071426"/>
 
 ### ELIUD ROTICH
 
-Software Engineer & Technology Builder.
+**SOFTWARE ENGINEER**
 
-📍 Nairobi, Kenya 🇰🇪
+<sub>Nairobi, Kenya · Building for the world</sub>
 
-Building intelligent digital products for a connected world.
+<sub>Designing, developing and engineering modern software experiences.</sub>
 
 </td>
-<td width="50%" valign="top" align="center">
+<td align="center" width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/02-MISSION-16A34A?style=for-the-badge&labelColor=071426"/>
+<img src="https://img.shields.io/badge/%E2%96%B6_02-MISSION-16A34A?style=for-the-badge&labelColor=071426"/>
 
 ### THE VISION
 
-Transforming complex ideas into scalable technology.
+**INNOVATION THROUGH CODE**
 
-From software platforms to AI-driven systems.
+<sub>Turning ambitious ideas into intelligent, scalable and impactful digital products.</sub>
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center">
+<td align="center" width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/03-SPECIALIZATION-F59E0B?style=for-the-badge&labelColor=071426"/>
+<img src="https://img.shields.io/badge/%E2%96%B6_03-EXPERTISE-FACC15?style=for-the-badge&labelColor=071426"/>
 
-### CORE DOMAINS
+### TECHNOLOGY DOMAINS
 
-⚡ Full-Stack Engineering
+<sub>FULL-STACK DEVELOPMENT</sub>
 
-🤖 Artificial Intelligence
+<sub>ARTIFICIAL INTELLIGENCE</sub>
 
-☁️ Cloud & Infrastructure
+<sub>CLOUD & DEVOPS</sub>
+
+<sub>FINTECH & AUTOMATION</sub>
 
 </td>
-<td width="50%" valign="top" align="center">
+<td align="center" width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/04-OPERATIONS-F97316?style=for-the-badge&labelColor=071426"/>
+<img src="https://img.shields.io/badge/%E2%96%B6_04-ENGINEERING-F97316?style=for-the-badge&labelColor=071426"/>
 
-### WHAT I BUILD
+### WHAT I CREATE
 
-- AI-powered platforms
-- Fintech & payment systems
-- SaaS applications
-- Intelligent automation
+<sub>◈ AI-POWERED PLATFORMS</sub>
+
+<sub>◈ SCALABLE SAAS APPLICATIONS</sub>
+
+<sub>◈ FINANCIAL TECHNOLOGY</sub>
+
+<sub>◈ INTELLIGENT DIGITAL SYSTEMS</sub>
 
 </td>
 </tr>
@@ -82,7 +91,7 @@ From software platforms to AI-driven systems.
 
 <div align="center">
 
-*Think strategically. Engineer precisely. Execute relentlessly.*
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2500&pause=800&color=FACC15&center=true&vCenter=true&width=700&height=35&lines=%3E+IMAGINE.+ENGINEER.+DEPLOY.+EVOLVE.;%3E+TURNING+COMPLEXITY+INTO+POSSIBILITY."/>
 
 </div>
 
@@ -90,9 +99,9 @@ From software platforms to AI-driven systems.
 
 <div align="center">
 
-# ⚔️ PROJECT UNIVERSE
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=25&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&width=850&height=50&lines=%E2%9C%A6+PROJECT+UNIVERSE+%E2%9C%A6;%E2%9C%A6+ENGINEERING+IDEAS+INTO+REALITY+%E2%9C%A6"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=14&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=650&height=35&lines=FOUR+SYSTEMS.+FOUR+MISSIONS.+ONE+VISION.;ENGINEERING+THE+NEXT+GENERATION+OF+SOFTWARE."/>
+<sub>◈ FINTECH &nbsp; ◈ SPORTSTECH &nbsp; ◈ HRTECH &nbsp; ◈ GOVTECH</sub>
 
 </div>
 
@@ -102,46 +111,52 @@ From software platforms to AI-driven systems.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-CREDITICA-2563EB?style=for-the-badge&labelColor=071426"/>
+<img src="https://img.shields.io/badge/01-2563EB?style=for-the-badge&labelColor=071426"/>
 
-### 💳 CREDITICA
+# CREDITICA
 
 <img src="https://img.shields.io/badge/FINTECH-ARTIFICIAL_INTELLIGENCE-2563EB?style=flat-square"/>
 
-**AI CREDIT INTELLIGENCE**
+**AI-POWERED CREDIT INTELLIGENCE**
 
 </div>
 
-Intelligent financial technology for modern lending.
+<sub>◈ CREDIT SCORING</sub>
 
-- AI credit scoring
-- Borrower risk profiling
-- Fraud intelligence
-- Lending decision systems
+<sub>◈ BORROWER RISK ANALYTICS</sub>
 
-<img src="https://skillicons.dev/icons?i=python,ts,postgres&theme=dark"/>
+<sub>◈ FRAUD DETECTION</sub>
+
+<sub>◈ AUTOMATED LENDING DECISIONS</sub>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python,ts,postgres,docker&theme=dark"/>
 
 </td>
 <td width="50%" valign="top">
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/02-ODDSARENA-16A34A?style=for-the-badge&labelColor=071426"/>
+<img src="https://img.shields.io/badge/02-16A34A?style=for-the-badge&labelColor=071426"/>
 
-### ⚽ ODDSARENA
+# ODDSARENA
 
 <img src="https://img.shields.io/badge/SPORTSTECH-PREDICTIVE_AI-16A34A?style=flat-square"/>
 
-**AI SPORTS INTELLIGENCE**
+**AI-POWERED SPORTS INTELLIGENCE**
 
 </div>
 
-Advanced sports analytics and prediction systems.
+<sub>◈ FOOTBALL PREDICTION MODELS</sub>
 
-- Football match intelligence
-- Basketball analytics
-- Statistical modelling
-- LLM-powered analysis
+<sub>◈ BASKETBALL ANALYTICS</sub>
+
+<sub>◈ ADVANCED STATISTICAL MODELLING</sub>
+
+<sub>◈ LLM-POWERED MATCH ANALYSIS</sub>
+
+<br/>
 
 <img src="https://skillicons.dev/icons?i=python,react,ts,postgres&theme=dark"/>
 
@@ -152,33 +167,36 @@ Advanced sports analytics and prediction systems.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/03-KAZI_MAJU-F59E0B?style=for-the-badge&labelColor=071426"/>
+<img src="https://img.shields.io/badge/03-FACC15?style=for-the-badge&labelColor=071426"/>
 
-### 🌍 KAZI MAJU
+# KAZI MAJU
 
-<img src="https://img.shields.io/badge/HRTECH-GLOBAL_MOBILITY-F59E0B?style=flat-square"/>
+<img src="https://img.shields.io/badge/HRTECH-GLOBAL_MOBILITY-FACC15?style=flat-square"/>
 
 **GLOBAL EMPLOYMENT INTELLIGENCE**
 
 </div>
 
-Connecting talent with international opportunities.
+<sub>◈ INTERNATIONAL JOB DISCOVERY</sub>
 
-- Global job discovery
-- AI-powered CV analysis
-- Candidate matching
-- Employer verification
+<sub>◈ AI CV INTELLIGENCE</sub>
 
-<img src="https://skillicons.dev/icons?i=nextjs,python,postgres&theme=dark"/>
+<sub>◈ TALENT MATCHING</sub>
+
+<sub>◈ EMPLOYER VERIFICATION</sub>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=nextjs,python,postgres,ts&theme=dark"/>
 
 </td>
 <td width="50%" valign="top">
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/04-AGENT_21-F97316?style=for-the-badge&labelColor=071426"/>
+<img src="https://img.shields.io/badge/04-F97316?style=for-the-badge&labelColor=071426"/>
 
-### 🏛️ AGENT 21
+# AGENT 21
 
 <img src="https://img.shields.io/badge/GOVTECH-CIVIC_INTELLIGENCE-F97316?style=flat-square"/>
 
@@ -186,12 +204,15 @@ Connecting talent with international opportunities.
 
 </div>
 
-Technology for public transparency and accountability.
+<sub>◈ PUBLIC PROJECT MONITORING</sub>
 
-- Public project tracking
-- Procurement intelligence
-- Expenditure analytics
-- Citizen engagement
+<sub>◈ PROCUREMENT INTELLIGENCE</sub>
+
+<sub>◈ EXPENDITURE ANALYTICS</sub>
+
+<sub>◈ CITIZEN ENGAGEMENT</sub>
+
+<br/>
 
 <img src="https://skillicons.dev/icons?i=react,python,postgres,docker&theme=dark"/>
 
@@ -201,8 +222,6 @@ Technology for public transparency and accountability.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:2563EB,25:16A34A,50:FACC15,75:F97316,100:FFFFFF" width="100%"/>
-
-**MORE SYSTEMS. MORE POSSIBILITIES. ALWAYS BUILDING.**
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=15&duration=2400&pause=700&color=FACC15&center=true&vCenter=true&width=750&height=40&lines=%E2%9C%A6+FOUR+PROJECTS.+ONE+ENGINEERING+MINDSET.;%E2%9C%A6+MORE+IDEAS.+MORE+SYSTEMS.+MORE+INNOVATION."/>
 
 </div>
